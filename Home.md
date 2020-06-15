@@ -12,4 +12,8 @@ Welcome to the dnsct wiki!
 * By abusing prior wordlist via translation (ie. jhaddix english -> dnsct croatian, or [SecList//...//Other])
 
 ## End result
-> The end result is custom subdomain wordlist.
+> The end result is custom subdomain wordlist. We can then use gobuster to evaluate valid subdomain(s) on the target.
+
+References:
+* https://github.com/internetwache/CT_subdomains
+* https://github.com/ninoseki/crtsh
